@@ -1,0 +1,137 @@
+[
+    {
+        "model": "digestapi.bookcategory",
+        "pk": 1,
+        "fields": {
+            "book": 1,
+            "category": 1,
+            "date_created": "2024-11-12T10:00:00Z"
+        }
+    },
+    {
+        "model": "digestapi.bookcategory",
+        "pk": 2,
+        "fields": {
+            "book": 1,
+            "category": 6,
+            "date_created": "2024-11-12T10:05:00Z"
+        }
+    },
+    {
+        "model": "digestapi.bookcategory",
+        "pk": 3,
+        "fields": {
+            "book": 1,
+            "category": 8,
+            "date_created": "2024-11-12T10:10:00Z"
+        }
+    },
+    {
+        "model": "digestapi.bookcategory",
+        "pk": 4,
+        "fields": {
+            "book": 2,
+            "category": 2,
+            "date_created": "2024-11-12T10:15:00Z"
+        }
+    },
+    {
+        "model": "digestapi.bookcategory",
+        "pk": 5,
+        "fields": {
+            "book": 2,
+            "category": 6,
+            "date_created": "2024-11-12T10:20:00Z"
+        }
+    },
+    {
+        "model": "digestapi.bookcategory",
+        "pk": 6,
+        "fields": {
+            "book": 3,
+            "category": 7,
+            "date_created": "2024-11-12T10:25:00Z"
+        }
+    },
+    {
+        "model": "digestapi.bookcategory",
+        "pk": 7,
+        "fields": {
+            "book": 4,
+            "category": 7,
+            "date_created": "2024-11-12T10:30:00Z"
+        }
+    },
+    {
+        "model": "digestapi.bookcategory",
+        "pk": 8,
+        "fields": {
+            "book": 4,
+            "category": 8,
+            "date_created": "2024-11-12T10:35:00Z"
+        }
+    },
+    {
+        "model": "digestapi.bookcategory",
+        "pk": 9,
+        "fields": {
+            "book": 5,
+            "category": 7,
+            "date_created": "2024-11-12T10:40:00Z"
+        }
+    },
+    {
+        "model": "digestapi.bookcategory",
+        "pk": 10,
+        "fields": {
+            "book": 6,
+            "category": 4,
+            "date_created": "2024-11-12T10:45:00Z"
+        }
+    },
+    {
+        "model": "digestapi.bookcategory",
+        "pk": 11,
+        "fields": {
+            "book": 6,
+            "category": 7,
+            "date_created": "2024-11-12T10:50:00Z"
+        }
+    },
+    {
+        "model": "digestapi.bookcategory",
+        "pk": 12,
+        "fields": {
+            "book": 7,
+            "category": 1,
+            "date_created": "2024-11-12T10:55:00Z"
+        }
+    },
+    {
+        "model": "digestapi.bookcategory",
+        "pk": 13,
+        "fields": {
+            "book": 7,
+            "category": 7,
+            "date_created": "2024-11-12T11:00:00Z"
+        }
+    },
+    {
+        "model": "digestapi.bookcategory",
+        "pk": 14,
+        "fields": {
+            "book": 8,
+            "category": 1,
+            "date_created": "2024-11-12T11:05:00Z"
+        }
+    },
+    {
+        "model": "digestapi.bookcategory",
+        "pk": 15,
+        "fields": {
+            "book": 8,
+            "category": 7,
+            "date_created": "2024-11-12T11:10:00Z"
+        }
+    }
+]
