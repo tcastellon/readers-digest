@@ -1,0 +1,90 @@
+[
+    {
+        "model": "digestapi.book",
+        "pk": 1,
+        "fields": {
+            "title": "The Hunger Games",
+            "author": "Suzanne Collins",
+            "isbn_number": "978-0-439-02352-8",
+            "cover_image": "https://images.example.com/hunger-games.jpg",
+            "user": 3
+        }
+    },
+    {
+        "model": "digestapi.book",
+        "pk": 2,
+        "fields": {
+            "title": "Harry Potter and the Sorcerer's Stone",
+            "author": "J.K. Rowling",
+            "isbn_number": "978-0-439-70818-0",
+            "cover_image": "https://images.example.com/harry-potter.jpg",
+            "user": 1
+        }
+    },
+    {
+        "model": "digestapi.book",
+        "pk": 3,
+        "fields": {
+            "title": "To Kill a Mockingbird",
+            "author": "Harper Lee",
+            "isbn_number": "978-0-061-12008-4",
+            "cover_image": "https://images.example.com/mockingbird.jpg",
+            "user": 5
+        }
+    },
+    {
+        "model": "digestapi.book",
+        "pk": 4,
+        "fields": {
+            "title": "1984",
+            "author": "George Orwell",
+            "isbn_number": "978-0-451-52493-5",
+            "cover_image": "https://images.example.com/1984.jpg",
+            "user": 2
+        }
+    },
+    {
+        "model": "digestapi.book",
+        "pk": 5,
+        "fields": {
+            "title": "The Great Gatsby",
+            "author": "F. Scott Fitzgerald",
+            "isbn_number": "978-0-743-27356-5",
+            "cover_image": "https://images.example.com/gatsby.jpg",
+            "user": 6
+        }
+    },
+    {
+        "model": "digestapi.book",
+        "pk": 6,
+        "fields": {
+            "title": "Pride and Prejudice",
+            "author": "Jane Austen",
+            "isbn_number": "978-0-141-43951-8",
+            "cover_image": "https://images.example.com/pride-prejudice.jpg",
+            "user": 4
+        }
+    },
+    {
+        "model": "digestapi.book",
+        "pk": 7,
+        "fields": {
+            "title": "The Catcher in the Rye",
+            "author": "J.D. Salinger",
+            "isbn_number": "978-0-316-76917-4",
+            "cover_image": "https://images.example.com/catcher-rye.jpg",
+            "user": 1
+        }
+    },
+    {
+        "model": "digestapi.book",
+        "pk": 8,
+        "fields": {
+            "title": "Lord of the Flies",
+            "author": "William Golding",
+            "isbn_number": "978-0-571-05686-6",
+            "cover_image": "https://images.example.com/lord-flies.jpg",
+            "user": 3
+        }
+    }
+]

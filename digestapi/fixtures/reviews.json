@@ -1,0 +1,134 @@
+[
+    {
+        "model": "digestapi.review",
+        "pk": 1,
+        "fields": {
+            "book": 1,
+            "user": 2,
+            "rating_num": 9,
+            "comment": "Amazing book! The story was gripping and I couldn't put it down. Katniss is such a strong character.",
+            "date_posted": "2024-11-10T14:30:00Z"
+        }
+    },
+    {
+        "model": "digestapi.review",
+        "pk": 2,
+        "fields": {
+            "book": 1,
+            "user": 4,
+            "rating_num": 8,
+            "comment": "Really enjoyed this dystopian story. The world-building was fantastic.",
+            "date_posted": "2024-11-10T16:45:00Z"
+        }
+    },
+    {
+        "model": "digestapi.review",
+        "pk": 3,
+        "fields": {
+            "book": 2,
+            "user": 3,
+            "rating_num": 10,
+            "comment": "Absolutely magical! This book sparked my love for fantasy. J.K. Rowling created an incredible world.",
+            "date_posted": "2024-11-11T09:15:00Z"
+        }
+    },
+    {
+        "model": "digestapi.review",
+        "pk": 4,
+        "fields": {
+            "book": 2,
+            "user": 5,
+            "rating_num": 9,
+            "comment": "A perfect introduction to the wizarding world. Great characters and plot development.",
+            "date_posted": "2024-11-11T11:30:00Z"
+        }
+    },
+    {
+        "model": "digestapi.review",
+        "pk": 5,
+        "fields": {
+            "book": 3,
+            "user": 1,
+            "rating_num": 9,
+            "comment": "A powerful and important book about social justice. Harper Lee's writing is beautiful.",
+            "date_posted": "2024-11-11T13:20:00Z"
+        }
+    },
+    {
+        "model": "digestapi.review",
+        "pk": 6,
+        "fields": {
+            "book": 4,
+            "user": 6,
+            "rating_num": 8,
+            "comment": "Chilling and relevant. Orwell's vision of totalitarianism is frighteningly prescient.",
+            "date_posted": "2024-11-11T15:45:00Z"
+        }
+    },
+    {
+        "model": "digestapi.review",
+        "pk": 7,
+        "fields": {
+            "book": 4,
+            "user": 2,
+            "rating_num": 7,
+            "comment": "Important book but quite heavy. The themes are still relevant today.",
+            "date_posted": "2024-11-11T18:10:00Z"
+        }
+    },
+    {
+        "model": "digestapi.review",
+        "pk": 8,
+        "fields": {
+            "book": 5,
+            "user": 3,
+            "rating_num": 8,
+            "comment": "Beautiful prose and symbolism. The American Dream theme is powerfully portrayed.",
+            "date_posted": "2024-11-12T08:30:00Z"
+        }
+    },
+    {
+        "model": "digestapi.review",
+        "pk": 9,
+        "fields": {
+            "book": 6,
+            "user": 4,
+            "rating_num": 9,
+            "comment": "Witty and romantic! Elizabeth Bennet is one of literature's greatest heroines.",
+            "date_posted": "2024-11-12T10:15:00Z"
+        }
+    },
+    {
+        "model": "digestapi.review",
+        "pk": 10,
+        "fields": {
+            "book": 7,
+            "user": 5,
+            "rating_num": 7,
+            "comment": "An interesting coming-of-age story, though Holden can be frustrating at times.",
+            "date_posted": "2024-11-12T12:45:00Z"
+        }
+    },
+    {
+        "model": "digestapi.review",
+        "pk": 11,
+        "fields": {
+            "book": 8,
+            "user": 6,
+            "rating_num": 8,
+            "comment": "Dark but thought-provoking exploration of human nature and civilization.",
+            "date_posted": "2024-11-12T14:20:00Z"
+        }
+    },
+    {
+        "model": "digestapi.review",
+        "pk": 12,
+        "fields": {
+            "book": 3,
+            "user": 4,
+            "rating_num": 10,
+            "comment": "A timeless classic that everyone should read. Deals with important themes of prejudice and morality.",
+            "date_posted": "2024-11-12T16:30:00Z"
+        }
+    }
+]
